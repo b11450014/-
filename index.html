@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>綠點咖啡 Green Point Coffee</title>
+    <style>
+        /* 基本樣式 */
+        body { font-family: "Microsoft JhengHei", sans-serif; margin: 0; line-height: 1.6; }
+        
+        /* 導覽列樣式 */
+        nav {
+            background-color: #2d5a27; /* 森林綠 */
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+        nav a:hover { color: #f0c04a; }
+
+        /* 區塊內容 */
+        section { padding: 60px 20px; max-width: 800px; margin: auto; min-height: 80vh; }
+        .hero { background: #f4f4f4; text-align: center; padding: 100px 20px; }
+        h1 { color: #2d5a27; }
+        footer { background: #333; color: white; text-align: center; padding: 20px; }
+        /* 表單外層容器 */
+        .registration-form {
+            background: #fdfdfd;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e0e0e0;
+            margin-top: 30px;
+            text-align: left; /* 表單文字靠左比較好閱讀 */
+        }
+
+        .registration-form h3 {
+            color: #2d5a27;
+            margin-bottom: 20px;
+            border-left: 5px solid #2d5a27;
+            padding-left: 10px;
+        }
+
+        /* 表單群組（標籤+輸入框） */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        /* 輸入框、下拉選單、文字區域通用樣式 */
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+            box-sizing: border-box; /* 確保寬度包含 padding */
+        }
+
+        /* 送出按鈕樣式 */
+        .submit-btn {
+            background-color: #2d5a27;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            width: 100%; /* 手機版按鈕滿版 */
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            background-color: #3e7a36;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">首頁</a>
+        <a href="about.html">關於我們</a>
+        <a href="menu.html">美味菜單</a>
+        <a href="workshop.html">工作坊</a>
+        <a href="contact.html">聯絡資訊</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>歡迎來到 綠點咖啡</h1>
+        <p>每一口咖啡，都是我們續命的方法。</p>
+        <img src="https://media.istockphoto.com/id/1453049066/zh/%E7%85%A7%E7%89%87/female-barista-pouring-milk-to-make-a-cup-of-cappuccino-coffee-in-a-coffee-shop.jpg?s=612x612&w=0&k=20&c=nckslJW5zTBjHa9z0fVwjDusMdZY_00MSkiopJ3E_7Q=" alt="">
+    </section>
+   
+    
+    <footer>
+        &copy; 2026 Green Point Coffee. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
+
+
+
+增加照片改顏色跟文字
